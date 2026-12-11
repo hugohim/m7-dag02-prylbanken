@@ -9,7 +9,7 @@ type PrylarProps = {
   prylar: Pryl[];
 };
 
-export default function Prylar({ prylar }: PrylarProps) {
+export  function Prylar({ prylar }: PrylarProps) {
   void prylar;
   return <div>Prylar kommer här</div>;
 }
