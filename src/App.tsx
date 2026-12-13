@@ -6,7 +6,7 @@
 
 import Card from './components/Card'
 import Layout from './components/Layout'
-import { Prylar } from './components/Prylar'
+import Prylar from './components/Prylar'
 import { prylar } from './data/prylar'
 
 // Tips: importera Layout, Prylar, Card och prylar (från ./data/prylar.ts).
